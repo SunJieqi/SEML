@@ -111,7 +111,7 @@ class Learner:
                                  "Use for debugging or checking overfitting on test set. "
                                  "Not good practice to use when developing, hyperparameter tuning or training models.")
         parser.add_argument("--pretrained_checkpoint", "-pc", type=str, default=None)
-        parser.add_argument("--num_q", type=int, default=3)
+        parser.add_argument("--num_q", type=int, default=60)
         parser.add_argument("--r", default=False, action="store_true")
         parser.add_argument("--learning_rate", type=float, default=0.001) 
         parser.add_argument("--de_level", type=int, default=1)
