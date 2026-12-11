@@ -1,5 +1,6 @@
 # SEML : A Self-Enhanced Meta-Learning Framework for Few-Shot Action Recognition
 
+PyTorch implementation of A Self-Enhanced Meta-Learning Framework for Few-Shot Action Recognition
 
 ## Prerequisites
 
