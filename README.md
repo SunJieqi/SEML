@@ -29,10 +29,11 @@ python run_train.py --method SEML --backbone ViT --learning_rate 0.001 --shot 1 
 python run_train.py --method SEML --backbone ViT --learning_rate 0.001 --shot 5 --type flexible --de_level 1 --num_q 60 --num_workers 4 --tasks_per_batch 16 --dataset DATASET_NAME --num_gpus 1 
 ```
 
-<b>3-2.</b> Evaluate each model hmdb51_FSAR/ucf101_FSAR/ssv2_small_FSAR
+<b>3-2.</b> Evaluate each model 
 ```
 python run_eval.py --method SEML --backbone ViT --shot 1 --num_q 60 --type tiny  --num_workers 4 --dataset DATASET_NAME -pc MODEL_PATH
 ```
+Train each model follwing scripts or download pre-trained weights from (Baidu：https://pan.baidu.com/s/1J2r8AcRn-gQFV_f7Vj6T5w?pwd=a3um pw: a3um) 
 
 
 ## Acknowledgment
