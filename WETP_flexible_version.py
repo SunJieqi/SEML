@@ -260,8 +260,8 @@ class Wavelet(nn.Module):
         self.idwt = IDWT_1D(wavename=wavename)
 
         self.level = level
-        if agg == 80:
-            self.mlpx0 = nn.Linear(agg // 2, agg // 2)
+        #if agg == 80:
+        #    self.mlpx0 = nn.Linear(agg // 2, agg // 2)
         if level == 0:
             self.mlpx1 = nn.Linear(agg // 2, agg // 2)
         else:
